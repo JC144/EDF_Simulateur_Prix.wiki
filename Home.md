@@ -1,0 +1,1 @@
+Bienvenue sur la documentation de ce simulateur d'abonnements électrique !
