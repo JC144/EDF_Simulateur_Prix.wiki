@@ -10,6 +10,7 @@ Les tarifs sont des fichiers javascript (.js) avec la structure suivante:
 abonnements.push(
     {
         name: "EDF - Bleu",
+        offer_type: "TRV",
         lastUpdate: "2023-08-01",
         prices: [{
             puissance: 3,
@@ -35,6 +36,7 @@ abonnements.push(
 * "abonnements.push" permet d'ajouter l'abonnement au tableau contenant tous les abonnements.
 * Nous avons ensuite les propriétés suivantes :
   * name: au format suivant "FOURNISSEUR - NOM DE L'ABONNEMENT".
+  * offer_type: "TRV" ou "Marché" en fonction du type de contrat
   * lastUpdate: la date de démarrage du tarif.
   * hc: un tableau contenant les heures de début (start) et de fin (end) des heures creuses.
   * specialDays: un tableau contenant le numéro des jours spéciaux dans la semaine (0: dimanche, 1: lundi). Par exemple, les forfaits "spécial week-end".
